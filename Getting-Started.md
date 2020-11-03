@@ -1,0 +1,8 @@
+- poetry shell to start your virtual environment
+- poetry install to install dependencies
+- create .env file inside 'forecaster_project'
+- python manage.py makemigrations - to generate DB schema
+- python manage.py migrate - to create DB schema
+- python manage.py createsuperuser - to create user with admin access
+- python manage.py collectstatic - to collect apps static files
+- python manage.py runserver - to run server
