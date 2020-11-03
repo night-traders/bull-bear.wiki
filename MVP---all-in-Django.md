@@ -29,7 +29,8 @@ Watchlist page shows saved Stocks (if any) - get request
 
 Post request to prediction API 
 - {ticker name- from Stock table, current_date} - 
-  
+ * possibly send response from finnhub API candlestick data
+
 response = 7 days of prediction and will be saved to prediction table
 
 MVP tomorrow - show results for all stocks in stock table
@@ -47,3 +48,12 @@ Prediction Table:
   - day1 high:
   - day1 low:
   - day1 volume:
+
+create stockprediction.py inside bull_and_bear app
+- its input will be a stock ticker
+- output will be 2 months historical price + seven days of prediction inside a df
+- it will be displayed on the front end using mpl
+this file will be imported to views.py
+
+Dockerize and Deploy (Heroku)
+
